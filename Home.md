@@ -1,6 +1,6 @@
-# Welcome to the Stock Exchange Simulation
+# Welcome to the Stock Market Matching Engine
 
-This is a Simple Stock Exchange Simulation program with a matching engine. Developers and organizations can send trade messages and get them executed through the Exchange. 
+This is a Simple Stock Exchange Matching Engine program. Developers and organizations can send trade messages and get them executed through the Exchange. 
 
 ## Main Features 
 
@@ -11,3 +11,4 @@ This is a Simple Stock Exchange Simulation program with a matching engine. Devel
 5. Market Order matching.
 6. Order amendments and cancellations.
 7. All standard time in force types are supported.
+8. over 1000 trade matches per second. 
